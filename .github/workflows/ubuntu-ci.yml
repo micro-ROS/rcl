@@ -4,7 +4,6 @@ name: ubuntu CI micro-ROS rcl
 # because the branch names are the distro names:
 #  - humble  -> ros:humble-ros-base   (Ubuntu 22.04 jammy)
 #  - jazzy   -> ros:jazzy-ros-base    (Ubuntu 24.04 noble)
-#  - kilted  -> ros:kilted-ros-base   (Ubuntu 24.04 noble)
 #  - lyrical -> ros:lyrical-ros-base  (Ubuntu 26.04 resolute)
 #  - rolling -> ros:rolling-ros-base  (Ubuntu 26.04 resolute)
 #
@@ -35,14 +34,12 @@ on:
     branches:
       - humble
       - jazzy
-      - kilted
       - lyrical
       - rolling
   pull_request:
     branches:
       - humble
       - jazzy
-      - kilted
       - lyrical
       - rolling
   workflow_call:
